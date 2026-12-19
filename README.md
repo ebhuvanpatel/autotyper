@@ -87,6 +87,22 @@ Inside your `gemini` CLI session:
 
 Gemini will stop before clicking **Submit**. Review the code, optionally run sample tests, and click **Submit** manually.
 
+## One-Click Usage
+
+After initial setup, you can skip pasting `prompt.txt` every time:
+
+1. **Open takeUforward in Chrome** and click **BrowserMCP -> Connect** on the problem tab.
+2. **Double-click `TUF AutoSolver`** on your Desktop (or run [`run.bat`](run.bat) inside this folder). It automatically loads `prompt.txt` and launches `gemini -i` in interactive mode.
+3. **Approve the tool prompt if asked**, let Gemini type the solution into the editor, and **click Submit manually**.
+
+> To create the Desktop shortcut on another PC, run this once in PowerShell from the repo folder:
+> ```powershell
+> $s = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'TUF AutoSolver.lnk'))
+> $s.TargetPath = (Resolve-Path ".\run.bat").Path
+> $s.WorkingDirectory = (Get-Location).Path
+> $s.Save()
+> ```
+
 ## Fallback Auto-Typer (`autotype.py`)
 
 If a web editor's auto-indent or keyboard handling breaks formatting during MCP typing:
@@ -118,6 +134,7 @@ python autotype.py --delay 7 --interval 0.02
 ```text
 autotyper/
 ├── setup.ps1          # One-click Windows installer & BrowserMCP configurer
+├── run.bat            # One-click launcher (runs gemini -i with prompt.txt)
 ├── autotype.py        # Fallback clipboard-to-keyboard auto-typer
 ├── requirements.txt   # Python dependencies (pyautogui, pyperclip)
 ├── prompt.txt         # Ready-to-paste prompt for Gemini CLI
