@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Local Gemini / personal config files
+settings.json
+.gemini/
+*.local.json
+config.local.*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Logs & OS/editor clutter
+*.log
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,16 @@
+Use BrowserMCP to inspect the currently connected browser tab (takeUforward or a similar coding problem page).
+
+Follow these exact steps:
+1. Read the full problem statement, examples, constraints, selected programming language (C++ / Java / Python), and the exact starter code template directly from the active tab. Do NOT ask me to paste the problem.
+2. Design the optimal solution (best time and space complexity) that handles all edge cases and matches the exact class name, method signature, imports/headers, and starter template shown in the editor.
+3. Because this editor blocks copy-paste (`Ctrl+V` / clipboard), DO NOT use clipboard paste commands. Instead, focus the code editor and type the complete solution using keyboard input character-by-character so it matches the starter template cleanly.
+   - Preserve or replace only what is needed so there are no duplicate boilerplate lines or syntax errors.
+   - Watch for auto-inserted closing braces, brackets, parentheses, or quotes and avoid duplicating them.
+   - If the editor's auto-indent breaks formatting, stop typing, output the complete clean solution in a code block, and tell me to copy it and run `python autotype.py --strip-indent` as a fallback.
+4. You may double-check the code visible in the editor for obvious typos, missing braces, or indentation errors.
+5. CRITICAL RULE: STOP BEFORE CLICKING SUBMIT. Do NOT click the Submit button under any circumstance.
+
+When finished, briefly give me:
+- Time and space complexity of the solution
+- A short summary of the approach
+- Confirmation that the code is typed into the editor and ready for me to review and click Submit myself.
